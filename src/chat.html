@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Assistant — PTSP</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:'Segoe UI',sans-serif;background:#f0f2f5;height:100vh;display:flex;flex-direction:column}
+    header{background:#1E3A5F;color:white;padding:14px 24px;display:flex;align-items:center;justify-content:space-between}
+    header h1{font-size:18px}
+    .sub{font-size:12px;opacity:.7}
+    .logout{color:rgba(255,255,255,.7);text-decoration:none;font-size:13px}
+    .chat-area{flex:1;overflow-y:auto;padding:24px;display:flex;flex-direction:column;gap:16px}
+    .message{max-width:80%;border-radius:12px;padding:14px 18px;line-height:1.6;font-size:15px}
+    .user{align-self:flex-end;background:#1E3A5F;color:white}
+    .assistant{align-self:flex-start;background:white;color:#222;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+    .sources{margin-top:10px;padding-top:10px;border-top:1px solid #eee;font-size:13px;color:#666}
+    .source-item{color:#1E3A5F}
+    .input-area{background:white;padding:16px 24px;border-top:1px solid #e0e0e0;display:flex;gap:12px;align-items:flex-end}
+    textarea{flex:1;border:1.5px solid #ddd;border-radius:10px;padding:12px 16px;font-size:15px;resize:none;font-family:inherit;max-height:120px;outline:none}
+    textarea:focus{border-color:#1E3A5F}
+    .send-btn{background:#1E3A5F;color:white;border:none;border-radius:10px;padding:12px 20px;cursor:pointer;font-size:18px}
+    .send-btn:disabled{background:#ccc;cursor:not-allowed}
+    .welcome{text-align:center;color:#888;margin:auto}
+    .welcome h2{color:#1E3A5F;margin-bottom:8px}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+    .chip{background:white;border:1.5px solid #1E3A5F;color:#1E3A5F;padding:8px 14px;border-radius:20px;font-size:13px;cursor:pointer}
+    .chip:hover{background:#1E3A5F;color:white}
+    .dot{width:7px;height:7px;background:#888;border-radius:50%;display:inline-block;animation:bounce 1.2s infinite;margin:0 2px}
+    .dot:nth-child(2){animation-delay:.2s}.dot:nth-child(3){animation-delay:.4s}
+    @keyframes bounce{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-6px)}}
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>🤖 AI Assistant — PTSP</h1>
+      <div class="sub">Unit Evaluasi Proses dan Energi</div>
+    </div>
+    <div>
+      <span id="userName" style="font-size:13px;opacity:.8"></span>
+      <a href="/.auth/logout" class="logout" style="margin-left:16px">Keluar</a>
+    </div>
+  </header>
+  <div class="chat-area" id="chatArea">
+    <div class="welcome" id="welcome">
+      <h2>Selamat datang! 👋</h2>
+      <p>Tanyakan apapun tentang dokumen di OneDrive unit Anda.</p>
+      <div class="chips">
+        <div class="chip" onclick="sendChip(this)">Cari laporan terbaru</div>
+        <div class="chip" onclick="sendChip(this)">Dokumen apa saja yang tersedia?</div>
+        <div class="chip" onclick="sendChip(this)">Data konsumsi energi</div>
+        <div class="chip" onclick="sendChip(this)">Prosedur evaluasi proses</div>
+      </div>
+    </div>
+  </div>
+  <div class="input-area">
+    <textarea id="queryInput" placeholder="Tanyakan tentang dokumen Anda..." rows="1" onkeydown="handleKey(event)"></textarea>
+    <button class="send-btn" id="sendBtn" onclick="sendQuery()">➤</button>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

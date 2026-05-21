@@ -1,0 +1,7 @@
+azure-functions
+azure-search-documents
+msal
+requests
+groq
+python-dotenv
+tiktoken
