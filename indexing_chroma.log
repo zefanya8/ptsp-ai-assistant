@@ -1,0 +1,82 @@
+nohup: ignoring input
+[0;93m2026-06-07 20:31:48.357352590 [W:onnxruntime:Default, device_discovery.cc:133 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A03:00/device:07/VMBUS:01/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+
+ PTSP AI Assistant — Pengindeksan Google Drive ke ChromaDB
+==========================================================
+Batch 4: file ke-1501 sampai 2000
+
+[1/4] Menyiapkan ChromaDB...
+Chunks sudah terindeks: 316803
+Akan skip file yang sudah ada.
+
+[2/4] Menghubungkan ke Google Drive...
+Total file PDF: 2061
+File yang akan diproses batch ini: 500
+
+[3/4] Mengekstrak dan mengindeks...
+  [1501/2061] 50068353_A4-P________1.0_EN.PDF
+    14 chunks
+  [1502/2061] 50068309_A4-P________1.0_EN.PDF
+    74 chunks
+  [1503/2061] 50068310_A4-P________1.0_EN.PDF
+    21 chunks
+  [1504/2061] 50068251_A4-P________1.0_EN.PDF
+    7 chunks
+  [1505/2061] 50068189_A4-P________1.0_EN.PDF
+    6 chunks
+  [1506/2061] 50068220_A-P________1.0_EN.PDF
+    17 chunks
+  [1507/2061] 50068150_A4-P________1.0_EN.PDF
+    5 chunks
+  [1508/2061] 50068152_A4-P________1.0_EN.PDF
+    6 chunks
+  [1509/2061] 50068148_A4-P________1.0_EN.PDF
+    5 chunks
+  [1510/2061] 50068140_A4-P________1.0_EN.PDF
+    6 chunks
+  [1511/2061] 50068127_A4-P________1.0_EN.PDF
+    5 chunks
+  [1512/2061] 50068118_A4-P________1.0_EN.PDF
+    85 chunks
+  [1513/2061] 50068121_A4-P________1.0_EN.PDF
+    5 chunks
+  [1514/2061] 50068090_A4-P________1.0_EN.PDF
+    6 chunks
+  [1515/2061] 50068117_A4-P________1.0_EN.PDF
+    6 chunks
+  [1516/2061] 50068102_A4-P________1.0_EN.PDF
+    10 chunks
+  [1517/2061] 50068084_A4-P________1.0_EN.PDF
+    32 chunks
+  [1518/2061] 50068074_A4-P________1.0_EN.PDF
+    8 chunks
+  [1519/2061] 50068084_A4-P________1.0_EN-75813000NBS0413.PDF
+    Error: Error in compaction: Failed to apply logs to the hnsw segment writer
+  [1520/2061] 50068059_A4-P________1.0_EN.PDF
+    Error: Query error: Database error: error returned from database: (code: 13) database or disk is full
+  [1521/2061] 50068057_A4-P________1.0_EN.PDF
+    Error: Query error: Database error: error returned from database: (code: 13) database or disk is full
+  [1522/2061] 50068070_A4-P________1.0_EN.PDF
+    Error: Query error: Database error: error returned from database: (code: 13) database or disk is full
+  [1523/2061] 50068054_A4-P________1.0_EN.PDF
+    Error: Query error: Database error: error returned from database: (code: 13) database or disk is full
+  [1524/2061] 50068055_A4-P________1.0_EN.PDF
+    Error: Query error: Database error: error returned from database: (code: 13) database or disk is full
+  [1525/2061] 50068044_A4-P________1.0_EN.PDF
+    Error: Query error: Database error: error returned from database: (code: 13) database or disk is full
+  [1526/2061] 50068027_A4-P________1.0_EN.PDF
+    Error: Query error: Database error: error returned from database: (code: 13) database or disk is full
+  [1527/2061] 50068012_A4-P________1.0_EN.PDF
+    Error: Query error: Database error: error returned from database: (code: 13) database or disk is full
+  [1528/2061] 50068008_A4-P________1.0_EN.PDF
+    Error: Query error: Database error: error returned from database: (code: 13) database or disk is full
+  [1529/2061] 50067994_A4-P________1.0_EN.PDF
+    Error: Query error: Database error: error returned from database: (code: 13) database or disk is full
+  [1530/2061] 50068001_A4-P________2.0_EN.PDF
+    Error: Query error: Database error: error returned from database: (code: 13) database or disk is full
+  [1531/2061] 50067987_A4-P________2.0_EN.PDF
+    Error: Query error: Database error: error returned from database: (code: 13) database or disk is full
+  [1532/2061] 50067992_A4-P________1.0_EN.PDF
+    Error: Query error: Database error: error returned from database: (code: 13) database or disk is full
+  [1533/2061] 50067971_A-P________1.0_EN.PDF
+    Error: Query error: Database error: error returned from database: (code: 13) dat
